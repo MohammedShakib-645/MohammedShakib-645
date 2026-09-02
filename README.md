@@ -39,9 +39,8 @@ About Me
 
   ---
 
-  ## 📈 GitHub Activity Graph
+  ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohammedShakib-645&theme=react-dark&hide_border=true)
 
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohammedShakib-645&theme=react-dark&hide_border=true)
 
 
 
