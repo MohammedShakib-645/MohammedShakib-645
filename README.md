@@ -38,7 +38,10 @@ About Me
   | Portfolio Website | Personal portfolio live on GitHub Pages | [Live](https://MohammedShakib-645.github.io/portfolio) |
 
   
-## 📊 GitHub Activity
-[![GitHub Streak](https://github-readme-stats.tuhidulhossain.com/api/streak?username=MohammedShakib-645&theme=aurora&hide_border=true)](https://github.com/MohammedShakib-645)
+## ⚡ GitHub Analytics
+
+<p align="center">
+  <img src="./profile/activity-consistency-wide-dark.svg" width="820" />
+</p>
 
 
