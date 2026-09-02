@@ -39,7 +39,6 @@ About Me
 
   
 ## 📊 GitHub Activity
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MohammedShakib-645&theme=react&hide_border=true)](https://github.com/MohammedShakib-645)
+[![GitHub Streak](https://github-readme-stats.tuhidulhossain.com/api/streak?username=MohammedShakib-645&theme=aurora&hide_border=true)](https://github.com/MohammedShakib-645)
 
 
