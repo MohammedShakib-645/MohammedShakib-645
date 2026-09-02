@@ -38,6 +38,6 @@ About Me
   | Portfolio Website | Personal portfolio live on GitHub Pages | [Live](https://MohammedShakib-645.github.io/portfolio) |
 
   
-![GitHub Stats](https://ghstats.dev/api/card?username=MohammedShakib-645&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohammedShakib-645&show_icons=true&theme=tokyonight&hide_border=false&border_radius=12&card_width=350)
 
 
