@@ -37,9 +37,7 @@ About Me
   | Exam Strategy Simulator | Python Flask web app — calculates exam score + strategy tips | [Code](https://github.com/MohammedShakib-645/exam-strategy-simulator) · [Live](https://mohammedshakib-645.github.io/exam-strategy-simulator/) |
   | Portfolio Website | Personal portfolio live on GitHub Pages | [Live](https://MohammedShakib-645.github.io/portfolio) |
 
-  ---
-
-  ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MohammedShakib-645&theme=react-dark&hide_border=true)
+  ---![GitHub Activity Graph](https://github-readme-activity-graph.cyclic.app/graph?username=MohammedShakib-645&theme=react-dark&hide_border=true)
 
 
 
