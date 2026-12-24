@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-hero-hd.gif" alt="Mohammed Shakib 3D Animated Hero Banner" width="100%" />
+<img src="./assets/profile-hero-3d-v2.gif" alt="Mohammed Shakib 3D Animated Hero Banner" width="100%" />
 
 <br/>
 
