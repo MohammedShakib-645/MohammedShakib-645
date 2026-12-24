@@ -1,9 +1,16 @@
 <div align="center">
 
-<img src="./assets/profile-hero-3d.svg" alt="Mohammed Shakib 3D Profile Banner" width="100%" />
+<img src="./assets/profile-hero-3d.jpg" alt="Mohammed Shakib 3D Studio Hero Banner" width="100%" />
 
 <br/>
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=B.Tech+2nd+Year+CSE+(AI+%26+ML)+Student;Building+Local+AI+Assistants+%26+Computer+Vision+Systems;Rust+%E2%80%A2+Python+%E2%80%A2+TypeScript+%E2%80%A2+React+%E2%80%A2+OpenCV" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://github.com/MohammedShakib-645?tab=followers"><img src="https://img.shields.io/github/followers/MohammedShakib-645?label=Follow%20Me&style=for-the-badge&logo=github&color=2563EB" /></a>
 <a href="https://linkedin.com/in/mohammed-shakib-56b28437"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://kaggle.com/mohammedshakib123"><img src="https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" /></a>
 <a href="https://MohammedShakib-645.github.io/portfolio"><img src="https://img.shields.io/badge/Portfolio-Visit-6D28D9?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
@@ -40,7 +47,7 @@ I'm **Mohammed Shakib**, a **B.Tech 2nd Year Computer Science (AI & ML)** studen
 
 ### Tech Stack
 
-<p>
+<div align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
@@ -51,7 +58,7 @@ I'm **Mohammed Shakib**, a **B.Tech 2nd Year Computer Science (AI & ML)** studen
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
   <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-</p>
+</div>
 
 ---
 
