@@ -16,7 +16,7 @@
 
 ### About Me
 
-I'm **Mohammed Shakib**, a **B.Tech Computer Science (AI & ML)** student passionate about building practical software — from **local AI assistants & computer-vision systems** to **high-performance desktop & web applications**.
+I'm **Mohammed Shakib**, a **B.Tech 2nd Year Computer Science (AI & ML)** student passionate about building practical software — from **local AI assistants & computer-vision systems** to **high-performance desktop & web applications**.
 
 - **Focus Areas:** Artificial Intelligence, Machine Learning, Computer Vision, Local LLMs, Systems Programming, and Full-Stack Development.
 - **Currently Exploring:** Agentic AI workflows, Rust + Tauri desktop engineering, and TypeScript/React interfaces.
